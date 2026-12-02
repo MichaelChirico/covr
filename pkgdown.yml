@@ -1,6 +1,11 @@
-pandoc: 2.0.5
-pkgdown: 1.0.0
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
+  articles/base-r: base-r.html
   how_it_works: how_it_works.html
-
+  shiny: shiny.html
+last_built: 2026-12-02T20:00Z
+urls:
+  reference: https://covr.r-lib.org/reference
+  article: https://covr.r-lib.org/articles
